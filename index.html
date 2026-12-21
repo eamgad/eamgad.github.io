@@ -70,8 +70,9 @@ h1 { font: 700 clamp(2.2rem, 5.5vw, 3.6rem)/1.08 var(--display); margin: 0 0 18p
 .btn.primary { background: var(--accent); color: var(--accent-ink); }
 .btn.ghost { color: var(--accent); }
 #lectures .actions .btn:first-child { border-color: var(--coral); color: var(--coral); }
-#lectures .actions .btn:nth-child(3) { background: var(--blue); border-color: var(--blue); color: var(--blue-ink); }
+#lectures .software-links .btn:nth-child(2) { background: var(--blue); border-color: var(--blue); color: var(--blue-ink); }
 .btn.purple { background: var(--purple); border-color: var(--purple); color: #ffffff; }
+#lectures .software-links { display: grid; justify-items: start; gap: 12px; }
 .mono { aspect-ratio: 5/6; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; display: grid; place-items: center; font: 700 4.2rem var(--display); color: var(--accent); position: relative; }
 .mono { overflow: hidden; }
 .mono img { width: 100%; height: 100%; object-fit: cover; display: block; }
@@ -205,10 +206,13 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--m
       <div class="body">
         <div class="actions">
           <a class="btn ghost" href="https://www.youtube.com/channel/UCM-w5RhPhiFJ9CA6FB2TTPw">YouTube channel</a>
+        </div>
+        <h3 class="sub">Software</h3>
+        <div class="software-links">
           <a class="btn primary" href="https://github.com/eamgad/eamgad.github.io/releases/tag/kinetic-models-v1.14">Kinetic Models v1.14</a>
           <a class="btn primary" href="https://github.com/eamgad/eamgad.github.io/releases/download/kinetic-models-v2.0.3/Kinetic.Models.v2.0.3.exe">Kinetic Models v2.0.3</a>
+          <a class="btn purple" href="https://github.com/eamgad/eamgad.github.io/releases/download/orca-workbench-v1.5.11/ORCAWorkbench.exe">Download ORCA Workbench</a>
         </div>
-        <p><a class="btn purple" href="https://github.com/eamgad/eamgad.github.io/releases/download/orca-workbench-v1.5.11/ORCAWorkbench.exe">Download ORCA Workbench</a></p>
       </div>
     </div>
   </section>
