@@ -76,6 +76,9 @@ h1 { font: 700 clamp(2.2rem, 5.5vw, 3.6rem)/1.08 var(--display); margin: 0 0 18p
 .btn.gold { background: var(--gold); border-color: var(--gold); color: #ffffff; }
 #lectures .software-links { display: grid; justify-items: start; gap: 12px; }
 #lectures .software-links .btn { width: min(100%, 360px); text-align: center; }
+#lectures .software-links .app { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; width: 100%; }
+#lectures .software-links .pres { font-size: .85rem; font-weight: 500; color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 1px; white-space: nowrap; }
+#lectures .software-links .pres:hover { color: var(--accent); border-color: var(--accent); }
 #lectures .body > .sub { font-size: 1.75rem; font-weight: 700; }
 .mono { aspect-ratio: 5/6; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; display: grid; place-items: center; font: 700 4.2rem var(--display); color: var(--accent); position: relative; }
 .mono { overflow: hidden; }
@@ -226,11 +229,20 @@ footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--m
           <a class="btn primary" href="https://zenodo.org/records/25860713">TGA Workbench 3.0.1 on Zenodo</a>
           <a class="btn blue" href="https://github.com/eamgad/tga-workbench/releases/download/tga-workbench-v3.0.1/TGA.Workbench.3.0.1.exe">TGA Workbench v3.0.1</a>
           <a class="btn primary" href="https://zenodo.org/records/25748282">ORCA Workbench 1.8.36 on Zenodo</a>
-          <a class="btn purple" href="https://github.com/eamgad/orca-workbench/releases/download/v1.8.37/ORCAWorkbench.exe">ORCA Workbench v1.8.37</a>
+          <div class="app">
+            <a class="btn purple" href="https://github.com/eamgad/orca-workbench/releases/download/v1.8.37/ORCAWorkbench.exe">ORCA Workbench v1.8.37</a>
+            <a class="pres" href="/presentations/ORCA-Workbench-presentation.pptx" target="_blank" rel="noopener" title="ORCA Workbench presentation, 10 slides, opens in a new tab">Presentation</a>
+          </div>
           <a class="btn primary" href="https://zenodo.org/records/25786511">PW Workbench 0.3.7 on Zenodo</a>
-          <a class="btn coral" href="https://github.com/eamgad/pw-workbench/releases/download/v0.3.7/PW-Workbench-0.3.7.exe">PW Workbench v0.3.7</a>
+          <div class="app">
+            <a class="btn coral" href="https://github.com/eamgad/pw-workbench/releases/download/v0.3.7/PW-Workbench-0.3.7.exe">PW Workbench v0.3.7</a>
+            <a class="pres" href="/presentations/PW-Workbench-presentation.pptx" target="_blank" rel="noopener" title="PW Workbench presentation, 10 slides, opens in a new tab">Presentation</a>
+          </div>
           <a class="btn primary" href="https://zenodo.org/records/25860289">Dock Workbench 0.1.53 on Zenodo</a>
-          <a class="btn gold" href="https://github.com/eamgad/dock-workbench/releases/download/v0.1.53/Dock-Workbench-0.1.53.exe">Dock Workbench v0.1.53</a>
+          <div class="app">
+            <a class="btn gold" href="https://github.com/eamgad/dock-workbench/releases/download/v0.1.53/Dock-Workbench-0.1.53.exe">Dock Workbench v0.1.53</a>
+            <a class="pres" href="/presentations/Dock-Workbench-presentation.pptx" target="_blank" rel="noopener" title="Dock Workbench presentation, 25 slides, opens in a new tab">Presentation</a>
+          </div>
           <a class="btn ghost" href="/introduction-orca7-quantum-espresso.pdf">Introduction: ORCA 7 and Quantum ESPRESSO</a>
       </div>
     </div>
